@@ -6,9 +6,15 @@
 //
 
 import SwiftUI
-
+import FirebaseCore
+ 
 @main
 struct TrueMathApp: App {
+    
+    init () {
+        FirebaseApp.configure()
+    }
+    
     var body: some Scene {
         WindowGroup {
             ContentView()
